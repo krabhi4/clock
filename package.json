@@ -9,10 +9,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.5.1"
+    "astro": "^7.5.2"
   },
   "devDependencies": {
     "@astrojs/ts-plugin": "^1.11.1",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.175.0"
   }
 }
